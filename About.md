@@ -8,7 +8,7 @@ The 'Solutions' table (top right) then shows the set of solutions that are viabl
 
 Note that in some cases there may not be a viable solution for a selected fan. For example, starting from the use case that loads automatically, selecting a 4.3m (14 ft) diameter fan as a candidate fan will not add any new solutions to the Solutions table. This is because there are no viable solutions - the selected 3.7 m (12.1ft) ceiling height is too low given the blade height requirements (this fan must be mounted with blades above 3.1m or 10 ft) and recommended mount distance (this fan requires a distance of 2.8 ft from balde to ceiling) for a fan of this size.
 
-- For more detailed information, read the [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/UserGuide). 
+- For more detailed information, read the [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/User-Guide). 
 - For questions, please take a look at the [FAQs](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/FAQ). 
 
 If these resources don't provide the information you are looking for, or if you would like to contribute to this tool, please contact [Paul Raftery](https://cbe.berkeley.edu/about-us/people/paul-raftery/) directly.
