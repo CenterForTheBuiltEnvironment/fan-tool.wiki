@@ -1,11 +1,11 @@
 ![CBE](https://cbe.berkeley.edu/wp-content/uploads/2018/10/CBE-logo-2018.png)
 # CBE Fan Tool Frequently Asked Questions (FAQ)
-This document contains frequently asked questions about the CBE Fan Tool. Users can find more information in the [About page](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/About), [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/UserGuide), and CBE Ceiling Fan Design Guide.
+This document contains frequently asked questions about the CBE Fan Tool. Users can find more information in the [About page](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/About), [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/User-Guide), and CBE Ceiling Fan Design Guide.
 
-##### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
-##### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
-##### [What is a fan 'cell'?](#what-is-a-fan-cell)
-##### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
+### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
+### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
+### [What is a fan 'cell'?](#what-is-a-fan-cell)
+### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 
 ### What is a fan 'cell'?
 We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each fan match the on-center spacing between fans in the x- and y- directions.
