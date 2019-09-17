@@ -8,7 +8,7 @@ This document contains frequently asked questions about the CBE Fan Tool. Users 
 ### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 
 ### What is a fan 'cell'?
-We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each fan match the on-center spacing between fans in the x- and y- directions.
+We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each cell match the on-center spacing between fans in the x- and y- directions.
 
 ### What if the floor plan is not a rectangle?
 Use the average width and length of the room, ensuring that the total floor area remains the same as the actual floor plan.
