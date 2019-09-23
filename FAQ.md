@@ -1,6 +1,8 @@
 ![CBE](https://cbe.berkeley.edu/wp-content/uploads/2018/10/CBE-logo-2018.png)
 # CBE Fan Tool Frequently Asked Questions (FAQ)
-This document contains frequently asked questions about the CBE Fan Tool. Users can find more information in the [About page](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/About), [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/User-Guide), and CBE Ceiling Fan Design Guide.
+This document contains frequently asked questions about the CBE Fan Tool. Users can find more information in the [About page](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/About), [User Guide](https://github.com/CenterForTheBuiltEnvironment/fan-tool/wiki/User-Guide), and upcoming CBE Ceiling Fan Design Guide.
+
+We plan to continually update this document as folks ask questions, so please reach out directly (contact [Paul Raftery](https://cbe.berkeley.edu/about-us/people/paul-raftery/) directly) if you have a question that would be good to answer here.
 
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
