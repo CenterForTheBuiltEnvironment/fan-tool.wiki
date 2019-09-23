@@ -5,7 +5,7 @@ This document contains frequently asked questions about the CBE Fan Tool. Users 
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 ### [What is a fan 'cell'?](#what-is-a-fan-cell)
-### [What about moving the fans from the specified locations?](#what-about-moving-the-fans-from-the-specified-locations)
+### [What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
 ### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 
 ### What is a fan 'cell'?
@@ -17,7 +17,7 @@ Use the average width and length of the room, ensuring that the total floor area
 ### What if the ceiling height varies?
 Use the average ceiling height of the space.
 
-### What about moving the fans from the specified locations?
+### What about placing fans off-center in the cell?
 The specified locations shown in each solution are only recommendations for where fans should be placed in the space to cover the floor area as uniformly as possible. However, it is important to note that ceiling fans can be installed anywhere that meets manufacturer, safety and code related requirements for that fan and application - they certainly do not need to be centered in a room, or to be laid out in a perfectly uniform grid. Ceiling fans should be located so as to best co-ordinate with aesthetic, lighting and/or structural needs. However, due to the limitations of the measurement data-set on which the models underlying this tool were built, the further the actual fan layout differs from that identified by the tool, the less accurate the airspeed estimates will be. We expect that if the fans are off-center by 0.05 times the fan cell width or less, there will be little effect on the overall air speed predictions.
 
 ### How accurate are the air speed predictions?
