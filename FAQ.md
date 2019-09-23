@@ -5,6 +5,7 @@ This document contains frequently asked questions about the CBE Fan Tool. Users 
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 ### [What is a fan 'cell'?](#what-is-a-fan-cell)
+### [What about moving the fans from the specified locations?](#what-about-moving-the-fans-from-the-specified-locations)
 ### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 
 ### What is a fan 'cell'?
@@ -16,6 +17,9 @@ Use the average width and length of the room, ensuring that the total floor area
 ### What if the ceiling height varies?
 Use the average ceiling height of the space.
 
+### What about moving the fans from the specified locations?
+The specified locations shown in each solution are only recommendations for where fans should be placed in the space to cover the floor area as uniformly as possible. However, it is important to note that ceiling fans can be installed anywhere that meets manufacturer, safety and code related requirements for that fan and application - they certainly do not need to be centered in a room, or to be laid out in a perfectly uniform grid. Ceiling fans should be located so as to best co-ordinate with aesthetic, lighting and/or structural needs. However, due to the limitations of the measurement data-set on which the models underlying this tool were built, the further the actual fan layout differs from that identified by the tool, the less accurate the airspeed estimates will be. We expect that if the fans are off-center by 0.05 times the fan cell width or less, there will be little effect on the overall air speed predictions.
+
 ### How accurate are the air speed predictions?
 It depends. For a square (or close to square) floor plan or fan cell, with the fan mounted at the center of each cell, and without furniture in the room, we expect the accuracy will closely match that of the models underlying the tool described [in this article](https://escholarship.org/uc/item/4p479663). These models are simple linear regressions based on a large dataset of laboratory experiments described in more detail here. In brief, the typical (i.e. median) accuracy is approximately +/- 10% for the lowest airspeed and area-weighted averages in the room. For the highest air speed in the room the accuracy is approximately +/- 20%. This is less accurate as the highest air speed occurs directly under the fan, and is depends on the blade geometry of the selected fan type.
 
@@ -25,6 +29,6 @@ That said, we can estimate the effects based on reasonable assumptions.
 
 For fan cells that are far from square, we believe it likely that the lowest air speed estimate (and uniformity) will be lower than estimated by the model. However, the  area-weighted average airspeed will likely remain similar as long as the cell aspect ratio is below 1.25 (the default maximum constraint on this parameter). However, the accuracy of the highest air speed estimate will probably remain similar. That is because the highest air speed occurs directly under the fan and is primarily driven by the fan, not the room geometry.
 
-Similarly, fans often must be placed 'off-center' within their cell due to practical constraints. For reasonably off-center fans (e.g. those that are less than 0.1 times the cell width or length off-center), we expect similar effects as with non-square cells above.
+Similarly, fans often must be placed 'off-center' within their cell due to practical constraints. For reasonably off-center fans (e.g. those that are less than 0.05 times the cell width or length off-center), we expect similar effects as with non-square cells above.
 
 In cases with furniture directly under the fan, the highest airspeed will likely be higher, as will the area-weighted average air-speeds. More information and measured data can be found [in this article](https://escholarship.org/uc/item/3pq2j9mh).
