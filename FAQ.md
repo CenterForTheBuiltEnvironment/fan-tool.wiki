@@ -4,6 +4,7 @@ This document contains frequently asked questions about the CBE Fan Tool. Users 
 
 We plan to continually update this document as folks ask questions, so please reach out directly (contact [Paul Raftery](https://cbe.berkeley.edu/about-us/people/paul-raftery/) directly) if you have a question that would be good to answer here.
 
+### [Why are there no solutions displayed?](#why-are-there-no-solutions-displayed)
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 ### [What is a fan 'cell'?](#what-is-a-fan-cell)
@@ -12,6 +13,11 @@ We plan to continually update this document as folks ask questions, so please re
 ### [What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
 ### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 ### [How much energy can this save?](#How-much-energy-can-this-save)
+
+### Why are there no solutions displayed?
+There are no solutions displayed because the combination of constraints and candidate fans you have selected do not yield a solution. There are many reasons why this may be the case. Review the User Guide to better understand how the tool identifies a solution and adjust your input accordingly. The most common things to check are:
+*  First, ensure that at least one fan is selected. 
+* Second, confirm that the selected fan(s) will fit in the ceiling height you have defined considering both UL 507 and mount distance requirements. If  it doesn't choose a smaller fan. 
 
 ### What is a fan 'cell'?
 We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each cell match the on-center spacing between fans in the x- and y- directions.
