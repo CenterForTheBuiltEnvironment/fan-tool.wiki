@@ -28,7 +28,7 @@ We define the 'cell' around a fan as the volume closest to that fan. For a room 
 Use the average width and length of the room, ensuring that the total floor area remains the same as the actual floor plan.
 
 ### What if the ceiling height varies?
-Use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan to ceiling meet manufacturer requirements everywhere where a fan is located.
+For example, a cathedral or vaulted ceiling. Here, use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan blade to ceiling meet manufacturer requirements everywhere a fan is located. Note than in general, there is a 0.6 m (2 ft) minimum clearance required from fan blades to any obstruction.
 
 ### What is 'Uniformity'?
 The 'Uniformity' metric is an attempt to capture how much variation in air speed an occupant in the space can expect to experience. It is calculated using 1 - (difference between max and min airspeed)/(max airspeed). A value of 1 means the space is completely uniform, and lower values indicate lower uniformity.
