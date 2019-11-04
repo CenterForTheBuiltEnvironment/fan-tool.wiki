@@ -8,7 +8,9 @@ We plan to continually update this document as folks ask questions, so please re
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 ### [What is a fan 'cell'?](#what-is-a-fan-cell)
+### [What is uniformity?(what-is-uniformity)
 ### [What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
+### [What air speeds are allowed by code?](#what-airspeeds-are-allowed-by-code)
 ### [What if there is a different number of fan blades?](#what-if-there-is-a-different-number-of-fan-blades)
 ### [What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
 ### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
@@ -28,10 +30,19 @@ Use the average width and length of the room, ensuring that the total floor area
 ### What if the ceiling height varies?
 Use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan to ceiling meet manufacturer requirements everywhere where a fan is located.
 
+
+### What is 'Uniformity'?
+The 'Uniformity' metric is an attempt to capture how much variation in air speed an occupant in the space can expect to experience. It is calculated using 1 - (difference between max and min airspeed)/(max airspeed). A value of 1 means the space is completely uniform, and lower values indicate lower uniformity.
+
 ### What does 'Cooling effect' mean?
 This value is the number of degrees that the ceiling fans allow the operative temperature to increase by while maintaining neutral thermal comfort. This is approximately how much a designer can increase the design _cooling_ setpoint for the HVAC equipment in a room with this fan configuration. Specifically, it is the same as the defintion of 'cooling effect' in ASHRAE Standard 55: while maintaining the same Standard Effective Temperature at otherwise standard conditions, the 'Cooling effect' value is the difference in operative temperature between the still air and elevated airspeed cases. We use the lowest seated/standing average airspeed in the room to calculate this. We do so because this location is where a 'typical' occupant will feel the warmest, and thus, this is the conservative approach for maintaining neutral conditions in the whole room. In other locations in the room, such as directly under the fan, air speeds will be higher and a 'typical' occupant will feel cooler. Correspondingly, a larger temperature increase can be achieved while maintaining neutral comfort conditions in these locations where air speeds are higher than the minimum achieved in the room. 
 
 This 'Cooling effect' is a quick way to approximate how much the fans will allow the temperature to increase in the space. However, to evaluate a specific thermal comfort condition, we recommend using the relevant air speed value directly in the [CBE Comfort Tool](http://comfort.cbe.berkeley.edu).
+
+### What air speeds are allowed by code?
+ASHRAE 55 allows air speeds up to 0.8 m/s (158 fpm) in scenarios where the occupants do not have local control of the air speed. When occupants have local control, there is no maximum upper limit to the air speed allowed by the standard. 
+
+
 
 ### What if there is a different number of fan blades?
 In full-scale laboratory tests, when operating at the same rated airflow, fans with the same diameter created a very similar air speed distribution in the room regardless of number of blades. In the results from this tool, the number of blades is only used for display purposes. By default, the tool assumes 6 blades for fans over 5 ft diameter, and 3 blades for anything else. Users can override the number of blades displayed on the plan visualizations by clicking on the 'Display settings' button.
