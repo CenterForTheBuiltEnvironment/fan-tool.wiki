@@ -8,18 +8,21 @@ We plan to continually update this document as folks ask questions, so please re
 * [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 * [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 * [What is a fan 'cell'?](#what-is-a-fan-cell)
-* [What is uniformity?](#what-is-uniformity)
+* [What is the 'fan air speed'?](#what-is-the-fan-air-speed)
+* [What is 'Uniformity'?](#what-is-uniformity)
 * [What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
+* [How much energy can this save?](#How-much-energy-can-this-save)
+* [What about fans blowing upwards?](#what-about-fans-blowing-upwards)
 * [What air speeds are allowed by code?](#what-airspeeds-are-allowed-by-code)
 * [What if there is a different number of fan blades?](#what-if-there-is-a-different-number-of-fan-blades)
 * [What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
 * [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
-* [How much energy can this save?](#How-much-energy-can-this-save)
+
 
 ### Why are there no solutions displayed?
 There are no solutions displayed because the combination of constraints and candidate fans you have selected do not yield a solution. There are many reasons why this may be the case. Review the User Guide to better understand how the tool identifies a solution and adjust your input accordingly. The most common things to check are:
-*  First, ensure that at least one fan is selected. 
-* Second, confirm that the selected fan(s) will fit in the ceiling height you have defined considering both UL 507 and mount distance requirements. If  it doesn't choose a smaller fan. 
+* First, ensure that at least one fan is selected. 
+* Second, confirm that the selected fan(s) will fit in the ceiling height you have defined considering both UL 507 and mount distance requirements. If it doesn't choose a smaller fan. 
 
 ### What is a fan 'cell'?
 We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each cell match the on-center spacing between fans in the x- and y- directions.
@@ -30,6 +33,9 @@ Use the average width and length of the room, ensuring that the total floor area
 ### What if the ceiling height varies?
 For example, a cathedral or vaulted ceiling. Here, use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan blade to ceiling meet manufacturer requirements everywhere a fan is located. Note than in general, there is a 0.6 m (2 ft) minimum clearance required from fan blades to any obstruction.
 
+### What is the 'fan air speed'?
+The 'fan air speed' is a metric that combines the effects of the diameter of the fan and the airflow through the fan. It is calculated by dividing the rated airflow by the circular area swept by the fan blades, and represents the average air speed through the fan blades. Higher values mean a higher maximum seated/standing airspeed in the space. One approximate relationship is that the maximum airspeed at any specific point in the space will be approximately 1.6 times the fan air speed.
+
 ### What is 'Uniformity'?
 The 'Uniformity' metric is an attempt to capture how much variation in air speed an occupant in the space can expect to experience. It is calculated using 1 - (difference between max and min airspeed)/(max airspeed). A value of 1 means the space is completely uniform, and lower values indicate lower uniformity.
 
@@ -37,6 +43,9 @@ The 'Uniformity' metric is an attempt to capture how much variation in air speed
 This value is the number of degrees that the ceiling fans allow the operative temperature to increase by while maintaining neutral thermal comfort. This is approximately how much a designer can increase the design _cooling_ setpoint for the HVAC equipment in a room with this fan configuration. Specifically, it is the same as the defintion of 'cooling effect' in ASHRAE Standard 55: while maintaining the same Standard Effective Temperature at otherwise standard conditions, the 'Cooling effect' value is the difference in operative temperature between the still air and elevated airspeed cases. We use the lowest seated/standing average airspeed in the room to calculate this. We do so because this location is where a 'typical' occupant will feel the warmest, and thus, this is the conservative approach for maintaining neutral conditions in the whole room. In other locations in the room, such as directly under the fan, air speeds will be higher and a 'typical' occupant will feel cooler. Correspondingly, a larger temperature increase can be achieved while maintaining neutral comfort conditions in these locations where air speeds are higher than the minimum achieved in the room. 
 
 This 'Cooling effect' is a quick way to approximate how much the fans will allow the temperature to increase in the space. However, to evaluate a specific thermal comfort condition, we recommend using the relevant air speed value directly in the [CBE Comfort Tool](http://comfort.cbe.berkeley.edu).
+
+### What about fans blowing upwards?
+All of the data shown in the tool is for fans blowing downwards as this is by far the more common and the more efficient way of creating air movement in the occupied space. Reversing a fan so that it blows upwards against the ceiling creates a much lower, but much more uniform air speed distribution in the space. This of course requires that the space that the fan (or fans) are in is bounded by a ceiling and walls on all sides. However, because the rated air flow is only available for fans blowing downwards, not upwards, the tool cannot predict what those air speeds will be for a given scenario. Based on the laboratory testing [in this article](https://escholarship.org/uc/item/4p479663), the area weighted average air speed for a fan blowing upwards will be very approximately half that of the same fan blowing downwards at the same speed. The ratio of air flow through a fan in the upwards vs. downwards direction depends on the fan type and associated blade geometry. Some fans have highly optimized blade designs to blow downwards efficiently and have an asymmetrical blade geometry, and generally do not perform as well in reverse compared to forward. Some fans have blades that can actually be inverted before mounting to the fan, and here, the airflow in the upwards direction is likely similar to the rated airflow. In these cases (a fan operating in reverse with inverted blades), the area weighted average airspeed is very approximately three-quarters that of the downwards case (a fan operating forwards with blades attached as normal).
 
 ### What air speeds are allowed by code?
 ASHRAE 55 allows air speeds up to 0.8 m/s (158 fpm) in scenarios where the occupants do not have local control of the air speed. When occupants have local control, there is no maximum upper limit to the air speed allowed by the standard. 
