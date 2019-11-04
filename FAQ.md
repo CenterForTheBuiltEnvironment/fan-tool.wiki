@@ -8,12 +8,12 @@ We plan to continually update this document as folks ask questions, so please re
 [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 [What is a fan 'cell'?](#what-is-a-fan-cell)
-### [What is uniformity?](#what-is-uniformity)
-### [What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
-### [What air speeds are allowed by code?](#what-airspeeds-are-allowed-by-code)
-### [What if there is a different number of fan blades?](#what-if-there-is-a-different-number-of-fan-blades)
-### [What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
-### [How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
+[What is uniformity?](#what-is-uniformity)
+[What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
+[What air speeds are allowed by code?](#what-airspeeds-are-allowed-by-code)
+[What if there is a different number of fan blades?](#what-if-there-is-a-different-number-of-fan-blades)
+[What about placing fans off-center in the cell?](#what-about-placing-fans-off-center-in-the-cell)
+[How accurate are the air speed predictions?](#how-accurate-are-the-air-speed-predictions)
 [How much energy can this save?](#How-much-energy-can-this-save)
 
 ### Why are there no solutions displayed?
