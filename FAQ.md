@@ -8,7 +8,7 @@ We plan to continually update this document as folks ask questions, so please re
 ### [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 ### [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 ### [What is a fan 'cell'?](#what-is-a-fan-cell)
-### [What is uniformity?(#what-is-uniformity)
+### [What is uniformity?](#what-is-uniformity)
 ### [What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
 ### [What air speeds are allowed by code?](#what-airspeeds-are-allowed-by-code)
 ### [What if there is a different number of fan blades?](#what-if-there-is-a-different-number-of-fan-blades)
@@ -30,7 +30,6 @@ Use the average width and length of the room, ensuring that the total floor area
 ### What if the ceiling height varies?
 Use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan to ceiling meet manufacturer requirements everywhere where a fan is located.
 
-
 ### What is 'Uniformity'?
 The 'Uniformity' metric is an attempt to capture how much variation in air speed an occupant in the space can expect to experience. It is calculated using 1 - (difference between max and min airspeed)/(max airspeed). A value of 1 means the space is completely uniform, and lower values indicate lower uniformity.
 
@@ -41,8 +40,6 @@ This 'Cooling effect' is a quick way to approximate how much the fans will allow
 
 ### What air speeds are allowed by code?
 ASHRAE 55 allows air speeds up to 0.8 m/s (158 fpm) in scenarios where the occupants do not have local control of the air speed. When occupants have local control, there is no maximum upper limit to the air speed allowed by the standard. 
-
-
 
 ### What if there is a different number of fan blades?
 In full-scale laboratory tests, when operating at the same rated airflow, fans with the same diameter created a very similar air speed distribution in the room regardless of number of blades. In the results from this tool, the number of blades is only used for display purposes. By default, the tool assumes 6 blades for fans over 5 ft diameter, and 3 blades for anything else. Users can override the number of blades displayed on the plan visualizations by clicking on the 'Display settings' button.
