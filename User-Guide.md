@@ -32,8 +32,8 @@ The tool then calculates the minimum and maximum allowed blade height, and only 
 
 ### Step 3: Assess air speeds
 The tool calculates the minimum, area-weighted average, and maximum airspeeds in the room using the experimentally derived equations described [in this article](https://escholarship.org/uc/item/4p479663). See the Appendix in that article for a worked example of the calculation for a seated occupant. There are two modifications made to account for the fact that these experiments all took place in square cells, whereas the fan cells in the tool are not typically square. 
-1) the tool also divides the minimum air speed estimate by the cell aspect ratio to account for the lower air speeds that can be expected from non-square rooms. Until more experimental data is available, this is our best estimate for this effect.
-2) the tool uses the square root of the floor area as the characteristic room width.
+* the tool also divides the minimum air speed estimate by the cell aspect ratio to account for the lower air speeds that can be expected from non-square rooms. Until more experimental data is available, this is our best estimate for this effect.
+* the tool uses the square root of the floor area as the characteristic room width.
 
 Once the tool calculates the airspeeds, it only retains solutions with results that fit within the constraints defined in the 'Which design air speed ranges?' input drop-down. 
 
