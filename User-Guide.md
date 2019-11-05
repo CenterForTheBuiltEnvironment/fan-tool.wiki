@@ -3,8 +3,10 @@
 
 This User Guide is a work in progress.
 
-[Scope](#scope)
-[Calculation method](#calculation-method)
+## Table of contents
+* [Scope](#scope)
+* [Calculation method](#calculation-method)
+
 ## Scope
 This tool allows designers to quickly select and layout ceiling fans to meet given airspeed requirements (or other constraints) in a given room.
 
