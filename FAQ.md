@@ -8,6 +8,7 @@ We plan to continually update this document as folks ask questions, so please re
 * [What if the floor plan is not a rectangle?](#what-if-the-floor-plan-is-not-a-rectangle)
 * [What if the ceiling height varies?](#what-if-the-ceiling-height-varies)
 * [What is a fan 'cell'?](#what-is-a-fan-cell)
+* [What range of fan diameters does this tool cover?](#what-range-of-fan-diameters-does-this-tool-cover)
 * [What is the 'fan air speed'?](#what-is-the-fan-air-speed)
 * [What is 'Uniformity'?](#what-is-uniformity)
 * [What does 'Cooling effect' mean?](#what-does-cooling-effect-mean)
@@ -32,6 +33,9 @@ Use the average width and length of the room, ensuring that the total floor area
 
 ### What if the ceiling height varies?
 For example, a cathedral or vaulted ceiling. Here, use the average ceiling height of the space. Additionally, ensure that the blade height and distance from fan blade to ceiling meet manufacturer requirements everywhere a fan is located. Note than in general, there is a 0.6 m (2 ft) minimum clearance required from fan blades to any obstruction.
+
+### What range of fan diameters does this tool cover?
+This tool works for fan diameters within the range of 1.2 - 4.3 m (4 - 14 ft). The underlying dataset developed from full-scale experiments also covered this range.
 
 ### What is the 'fan air speed'?
 The 'fan air speed' is a metric that combines the effects of the diameter of the fan and the airflow through the fan. It is calculated by dividing the rated airflow by the circular area swept by the fan blades, and represents the average air speed through the fan blades. Higher values mean a higher maximum seated/standing airspeed in the space. One approximate relationship is that the maximum airspeed at any specific point in the space will be approximately 1.6 times the fan air speed.
