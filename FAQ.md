@@ -22,8 +22,9 @@ We plan to continually update this document as folks ask questions, so please re
 
 ### Why are there no solutions displayed?
 There are no solutions displayed because the combination of constraints and candidate fans you have selected do not yield a solution. There are many reasons why this may be the case. Review the User Guide to better understand how the tool identifies a solution and adjust your input accordingly. The most common things to check are:
-* First, ensure that at least one fan is selected. 
-* Second, confirm that the selected fan(s) will fit in the ceiling height you have defined considering both UL 507 and mount distance requirements. If it doesn't choose a smaller fan. 
+* First, ensure that you have entered the room diemsnions
+* Second, ensure that at least one fan is selected. 
+* Third, confirm that the selected fan(s) will fit in the ceiling height you have defined considering both the minimum blade height (i.e. UL 507 safety requirements), mount distance requirements. If it doesn't choose a smaller fan, or one that can be mounted below 3.05 m (10 ft). 
 
 ### What is a fan 'cell'?
 We define the 'cell' around a fan as the volume closest to that fan. For a room with a single fan, the cell matches the room dimensions. For an array of fans in a room, the dimensions of each cell match the on-center spacing between fans in the x- and y- directions.
