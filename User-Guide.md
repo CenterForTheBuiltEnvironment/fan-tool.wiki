@@ -6,7 +6,7 @@ This User Guide is a work in progress.
 ## Table of contents
 * [Scope](#scope)
 * [Calculation method](#calculation-method)
-* [Example](#example)
+* [Walk-through example](#walk-through-example)
 
 ## Scope
 This tool allows designers to quickly select and layout ceiling fans to meet given airspeed requirements (or other constraints) in a given room.
@@ -47,7 +47,7 @@ In addition to the above, the tool also calculates additional metrics:
 ### Limitations 
 The underlying models are based on full-scale laboratory tests. Though these tests covered a wide range of fans and room sizes, for all test cases, the fans were centered in a square room so as to provide the most coverage. Cases with non-square rooms an/or off-centered fans will yield less accurate results.
 
-## Example
+## Walk-through example
 The tool itself provides an example for new users - simply click the 'Show me an example' button. The tool then loads an example design case for a 13 x 16 m space with a 3.7 m high ceiling. The example also has pre-selected 4 different fan types as design options that are being considered. The tool automatically calculates the solution using the [calculation method](#calculation-method), and one of these has been pre-selected. Clicking on a different solution allows users to explore the different choices they have that meet their design criteria and constraints.
 
 There are several different ways to display the results for a specific solution. The default selection is the 'Floor plan'.
